@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/Rumor_RvNN/
+results/probs/
+hp_*.json
+*.jsonl
+.ipynb_checkpoints/

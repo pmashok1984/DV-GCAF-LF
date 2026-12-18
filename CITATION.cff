@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "DV-GCAF-LF: Cross-Validated Weighted Late Fusion of a Dual-View Propagation Network and a Lexical SVM for Early Fake News Detection on Twitter"
+authors:
+  - family-names: Varalakshmi
+    given-names: K.
+  - family-names: Ashok Kumar
+    given-names: P. M.
+license: MIT
