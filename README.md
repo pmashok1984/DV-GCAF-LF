@@ -2,7 +2,7 @@
 
 Code, notebooks, results and figures for the paper:
 
-> K. Varalakshmi and P. M. Ashok Kumar. *DV-GCAF-LF: Cross-Validated Weighted Late Fusion of a Dual-View Propagation Network and a Lexical SVM for Early Fake News Detection on Twitter.* (under review)
+> K. Varalakshmi, P. M. Ashok Kumar, M. Koteswara Rao, Lakshmi Harika Palivela and S. Raghavendran. *DV-GCAF-LF: Dual-View Propagation Learning with Lexical Late Fusion for Early Fake News Detection on Twitter.* Submitted to the Journal of Computer Science (manuscript 9941-JCS).
 
 ![DV-GCAF-LF architecture](figures/fig1_architecture.png)
 
@@ -120,8 +120,8 @@ python scripts/crossfold_fusion.py --probs results/probs --out results/tables
 
 ```bibtex
 @article{varalakshmi_dvgcaflf,
-  title   = {DV-GCAF-LF: Cross-Validated Weighted Late Fusion of a Dual-View Propagation Network and a Lexical SVM for Early Fake News Detection on Twitter},
-  author  = {Varalakshmi, K. and Ashok Kumar, P. M.},
+  title   = {DV-GCAF-LF: Dual-View Propagation Learning with Lexical Late Fusion for Early Fake News Detection on Twitter},
+  author  = {Varalakshmi, K. and Ashok Kumar, P. M. and Koteswara Rao, M. and Palivela, Lakshmi Harika and Raghavendran, S.},
   note    = {Under review},
   year    = {2026}
 }

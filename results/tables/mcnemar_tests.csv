@@ -1,0 +1,21 @@
+dataset,comparison,only_first_right,only_second_right,p_mcnemar
+Twitter16,full+SVM vs SVM,38,20,0.0247
+Twitter16,graph_only+SVM vs SVM,46,19,0.0011
+Twitter16,bigcn+SVM vs SVM,60,32,0.0046
+Twitter16,rvnn+SVM vs SVM,25,19,0.4514
+Twitter16,full+SVM vs bigcn+SVM,34,44,0.3082
+Twitter16,full+SVM vs rvnn+SVM,29,17,0.1038
+Twitter16,full+SVM vs graph_only+SVM,14,23,0.1877
+Twitter16,graph_only+SVM vs bigcn+SVM,35,36,1.0
+Twitter16,graph_only+SVM vs rvnn+SVM,32,11,0.0019
+Twitter16,full+SVM vs full alone,82,28,0.0
+Twitter15,full+SVM vs SVM,48,29,0.0395
+Twitter15,graph_only+SVM vs SVM,53,27,0.0049
+Twitter15,bigcn+SVM vs SVM,36,28,0.3817
+Twitter15,rvnn+SVM vs SVM,45,31,0.1354
+Twitter15,full+SVM vs bigcn+SVM,35,24,0.1925
+Twitter15,full+SVM vs rvnn+SVM,39,34,0.64
+Twitter15,full+SVM vs graph_only+SVM,19,26,0.3713
+Twitter15,graph_only+SVM vs bigcn+SVM,42,24,0.0356
+Twitter15,graph_only+SVM vs rvnn+SVM,40,28,0.1818
+Twitter15,full+SVM vs full alone,168,56,0.0

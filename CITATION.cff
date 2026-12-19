@@ -1,9 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "DV-GCAF-LF: Cross-Validated Weighted Late Fusion of a Dual-View Propagation Network and a Lexical SVM for Early Fake News Detection on Twitter"
+title: "DV-GCAF-LF: Dual-View Propagation Learning with Lexical Late Fusion for Early Fake News Detection on Twitter"
 authors:
   - family-names: Varalakshmi
     given-names: K.
+    orcid: "https://orcid.org/0009-0004-6463-8019"
   - family-names: Ashok Kumar
     given-names: P. M.
+    orcid: "https://orcid.org/0000-0002-4134-4163"
+  - family-names: Koteswara Rao
+    given-names: M.
+    orcid: "https://orcid.org/0000-0003-3926-3214"
+  - family-names: Palivela
+    given-names: Lakshmi Harika
+    orcid: "https://orcid.org/0000-0002-3373-2991"
+  - family-names: Raghavendran
+    given-names: S.
+    orcid: "https://orcid.org/0000-0001-6352-3886"
 license: MIT
