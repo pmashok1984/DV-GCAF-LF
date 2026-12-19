@@ -1,4 +1,4 @@
-# DV-GCAF-LF: Weighted Late Fusion of a Dual-View Propagation Network and a Lexical SVM for Early Fake News Detection on Twitter
+# DV-GCAF-LF: Dual-View Propagation Learning with Lexical Late Fusion for Early Fake News Detection on Twitter
 
 Code, notebooks, results and figures for the paper:
 
